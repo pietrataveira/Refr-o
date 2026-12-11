@@ -1,0 +1,26 @@
+.conteudo-perfil {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.cartao-perfil { text-align: center; }
+.cartao-perfil h2 { margin: 12px 0 8px; }
+
+.cartao-perfil dl {
+    text-align: left;
+    margin-top: 22px;
+    display: grid;
+    gap: 4px;
+}
+
+.cartao-perfil dt { color: var(--texto-fraco); font-size: .78em; text-transform: uppercase; letter-spacing: .06em; margin-top: 10px; }
+.cartao-perfil dd { font-weight: 600; word-break: break-word; }
+
+.subtitulo-form { margin: 22px 0 10px; color: var(--lilas); }
+.subtitulo-form small { color: var(--texto-fraco); font-weight: 400; }
+
+@media (max-width: 900px) {
+    .conteudo-perfil { grid-template-columns: 1fr; }
+}

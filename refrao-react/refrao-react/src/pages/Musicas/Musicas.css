@@ -1,0 +1,39 @@
+.filtros-musicas {
+    display: grid;
+    grid-template-columns: 1fr 220px 220px;
+    gap: 12px;
+    margin-bottom: 26px;
+}
+
+.filtros-musicas .pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--campo);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 0 16px;
+}
+
+.filtros-musicas .pesquisa i { color: var(--lilas); }
+
+.filtros-musicas .pesquisa input {
+    flex: 1;
+    background: transparent;
+    color: var(--texto);
+    padding: 13px 0;
+}
+
+.item-catalogo { position: relative; }
+
+.acoes-card {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 6px;
+}
+
+@media (max-width: 800px) {
+    .filtros-musicas { grid-template-columns: 1fr; }
+}

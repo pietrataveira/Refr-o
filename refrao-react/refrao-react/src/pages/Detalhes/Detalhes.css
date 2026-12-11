@@ -1,0 +1,78 @@
+.detalhes-musica {
+    display: grid;
+    grid-template-columns: minmax(240px, 360px) 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+
+.capa-musica img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 30px 60px -25px rgba(217, 70, 239, .6);
+}
+
+.informacoes-musica h1 { font-family: var(--fonte-titulo); font-size: 2.8em; line-height: 1.05; margin: 10px 0 4px; }
+.link-artista { font-size: 1.25em; font-weight: 600; }
+
+.dados-musica {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.dados-musica div {
+    background: var(--campo);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 12px 16px;
+}
+
+.dados-musica p { color: var(--texto-fraco); font-size: .8em; text-transform: uppercase; letter-spacing: .06em; }
+.dados-musica h2 { font-size: 1.1em; margin-top: 4px; }
+
+.descricao-musica { color: var(--texto-suave); }
+
+.bloco-refrao {
+    margin-top: 22px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: var(--campo);
+    border: 1px solid var(--borda);
+}
+
+.bloco-refrao h3 { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.bloco-refrao h3 i { color: var(--rosa); }
+.botoes-refrao { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+
+.linha-refrao > p { color: var(--texto-suave); }
+.linha-tempo { position: relative; height: 10px; border-radius: 999px; background: rgba(196, 167, 255, .14); margin: 34px 0 8px; }
+.linha-tempo .antes { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; background: rgba(196, 167, 255, .3); }
+.linha-tempo .refrao { position: absolute; top: 0; bottom: 0; right: 0; border-radius: 999px; background: var(--gradiente); box-shadow: 0 0 18px rgba(217, 70, 239, .6); }
+.linha-tempo .marcador { position: absolute; top: -32px; transform: translateX(-50%); background: var(--rosa); color: #fff; font-size: .78em; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.tempos { display: flex; justify-content: space-between; font-size: .8em; color: var(--texto-fraco); }
+
+.titulo-comentarios { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+
+.formulario-comentario { display: grid; gap: 10px; margin-bottom: 22px; }
+.rodape-comentario { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.comentario {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+    padding: 16px 0;
+    border-top: 1px solid var(--borda);
+}
+
+.comentario .autor { font-weight: 700; }
+.comentario .autor small { color: var(--texto-fraco); font-weight: 400; margin-left: 8px; }
+.comentario p { color: var(--texto-suave); margin-bottom: 6px; }
+.acoes-comentario { display: flex; gap: 6px; }
+
+@media (max-width: 900px) {
+    .detalhes-musica { grid-template-columns: 1fr; }
+    .capa-musica img { max-width: 300px; }
+    .dados-musica { grid-template-columns: 1fr; }
+}

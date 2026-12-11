@@ -1,0 +1,28 @@
+.grade-painel {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.cartao-painel {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    gap: 4px;
+    padding: 22px 24px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--campo-2), var(--campo));
+    border: 1px solid var(--borda);
+    color: var(--texto);
+    transition: .2s;
+}
+
+.cartao-painel:hover { border-color: var(--rosa); transform: translateY(-3px); }
+.cartao-painel i { position: absolute; right: 22px; top: 22px; font-size: 1.6em; color: var(--lilas); opacity: .6; }
+.cartao-painel strong { font-family: var(--fonte-titulo); font-size: 2.6em; line-height: 1; }
+.cartao-painel span { color: var(--texto-suave); }
+
+@media (max-width: 900px) {
+    .grade-painel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
